@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!244 &-4726070299714366721
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 06b4525378be82b4b9d29705d0df7c35
+  m_EffectName: Attenuation
+  m_MixLevel: 4703869fd49b0f94dbcde367275494b3
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!241 &24100000
+AudioMixerController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: GameAudioMixer
+  m_OutputGroup: {fileID: 0}
+  m_MasterGroup: {fileID: 24300002}
+  m_Snapshots:
+  - {fileID: 24500006}
+  m_StartSnapshot: {fileID: 24500006}
+  m_SuspendThreshold: -80
+  m_EnableSuspend: 1
+  m_UpdateMode: 0
+  m_ExposedParameters:
+  - guid: 86a9a87e5f9cc864b9bb1a289dc10e5d
+    name: MusicVolume
+  - guid: 22e2dee3876c90d41a6ceb4de673e2dd
+    name: SFXVolume
+  m_AudioMixerGroupViews:
+  - guids:
+    - 888e2be057035ce41820379d027d13de
+    - 6c3312e079ce16c4ebb0fc2475adad85
+    - 6772734049e550643b8a85b7152124ec
+    name: View
+  m_CurrentViewIndex: 0
+  m_TargetSnapshot: {fileID: 24500006}
+--- !u!243 &24300002
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Master
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 888e2be057035ce41820379d027d13de
+  m_Children:
+  - {fileID: 9087309878488991151}
+  - {fileID: 2159265966274231412}
+  m_Volume: 6bce245062ebae8479591375529cfd1c
+  m_Pitch: a4b0b442a702dd440a64f236998e9d9d
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: 24400004}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
+--- !u!244 &24400004
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: ce1250bc63749c643975f542d47b85d3
+  m_EffectName: Attenuation
+  m_MixLevel: 4c689a1d92b7f0046b6ee7519e645780
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!245 &24500006
+AudioMixerSnapshotController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Snapshot
+  m_AudioMixer: {fileID: 24100000}
+  m_SnapshotID: 455568364f7333b479175812ea93fc99
+  m_FloatValues: {}
+  m_TransitionOverrides: {}
+--- !u!243 &2159265966274231412
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SFX
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 6772734049e550643b8a85b7152124ec
+  m_Children: []
+  m_Volume: 22e2dee3876c90d41a6ceb4de673e2dd
+  m_Pitch: b7a6f67b44c16d744b4e412880cd07e9
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: 5315551724021750772}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
+--- !u!244 &5315551724021750772
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 912348d0c14875845938227af16af896
+  m_EffectName: Attenuation
+  m_MixLevel: 9ad6d7dfd487bf748a54752dd10509d6
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!243 &9087309878488991151
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Music
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 6c3312e079ce16c4ebb0fc2475adad85
+  m_Children: []
+  m_Volume: 86a9a87e5f9cc864b9bb1a289dc10e5d
+  m_Pitch: 8f7602b582fbe664c89698e379227727
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: -4726070299714366721}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
