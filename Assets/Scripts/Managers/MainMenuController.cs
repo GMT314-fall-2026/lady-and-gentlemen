@@ -10,6 +10,7 @@ public class MainMenuController : MonoBehaviour
 
     [Header("Menu Panels")]
     [SerializeField] private GameObject mainPanel;
+    [SerializeField] private GameObject howToPlayPanel;
     [SerializeField] private GameObject settingsPanel;
     [SerializeField] private GameObject creditsPanel;
 
@@ -28,7 +29,6 @@ public class MainMenuController : MonoBehaviour
     IEnumerator FadeIn()
     {
         yield return new WaitForSecondsRealtime(0.5f);
-
         yield return Fade(1f, 0f);
     }
 
@@ -51,6 +51,11 @@ public class MainMenuController : MonoBehaviour
         StartCoroutine(SwitchPanel(mainPanel));
     }
 
+    public void ShowHowToPlay()
+    {
+        StartCoroutine(SwitchPanel(howToPlayPanel));
+    }
+
     public void ShowSettings()
     {
         StartCoroutine(SwitchPanel(settingsPanel));
@@ -66,17 +71,35 @@ public class MainMenuController : MonoBehaviour
         if (isTransitioning) yield break;
 
         isTransitioning = true;
-
         yield return Fade(0f, 1f);
 
         mainPanel.SetActive(false);
+        howToPlayPanel.SetActive(false);
         settingsPanel.SetActive(false);
         creditsPanel.SetActive(false);
 
         targetPanel.SetActive(true);
 
         yield return Fade(1f, 0f);
-
         isTransitioning = false;
+    }
+
+    public void PlayGame()
+    {
+        if (!isTransitioning)
+            StartCoroutine(LoadGameIntro());
+    }
+
+    IEnumerator LoadGameIntro()
+    {
+        isTransitioning = true;
+        yield return Fade(0f, 1f);
+        UnityEngine.SceneManagement.SceneManager.LoadScene("GameIntro");
+    }
+
+    public void QuitGame()
+    {
+        Application.Quit();
+        Debug.Log("Quit Game");
     }
 }
